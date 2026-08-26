@@ -3,7 +3,7 @@ class WebInspect < Formula
 
   desc "Inspect a URL's SEO, security headers, tech stack, and contacts from the terminal"
   homepage "https://github.com/JosejuX/rapidapi-metadata-extractor"
-  url "https://files.pythonhosted.org/packages/PLACEHOLDER/webmetadata_extractor-0.2.0.tar.gz"
+  url "https://files.pythonhosted.org/packages/fb/e0/b3d14f799435f13112c0ed9089e10368cd5291180377bd5a88fbe9e9722a/webmetadata_extractor-0.2.0.tar.gz"
   sha256 "90f0aaeb080d2e57ef87eec46fdcf2e58fbf31312289a4b04aa4d0e2a1a55520"
   license "MIT"
 
